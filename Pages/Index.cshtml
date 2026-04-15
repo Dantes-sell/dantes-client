@@ -1,0 +1,41 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Dantes Client Portal";
+}
+
+<section class="hero mb-4">
+    <h1>Dantes Client Subscription Portal</h1>
+    <p>Create an account, get your unique UID, and send it to the seller to activate your subscription.</p>
+    <div class="d-flex gap-2 mt-3">
+        <a class="btn btn-primary" asp-page="/Register">Create Account</a>
+        <a class="btn btn-outline-light" asp-page="/Login">Login</a>
+    </div>
+</section>
+
+<section class="row g-3">
+    <div class="col-md-6">
+        <div class="feature-card">
+            <h4>Fast activation</h4>
+            <p>After registration you instantly receive your personal UID. Send it to get your subscription enabled.</p>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="feature-card">
+            <h4>Simple account system</h4>
+            <p>Register with email, login and password. Login later by email or login and password.</p>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="feature-card">
+            <h4>Secure credentials</h4>
+            <p>Passwords are hashed in the database with a salted PBKDF2 algorithm.</p>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="feature-card">
+            <h4>Clear status</h4>
+            <p>The dashboard always shows your UID, subscription status and registration date.</p>
+        </div>
+    </div>
+</section>
